@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\caption{Controlled evaluation on $N=250$ disjoint MS COCO \texttt{val2017} prompts ($512\times512$, Tesla T4, batch size 4). Best distilled student per step regime in \textbf{bold}.}
+\label{tab:main_results}
+\begin{tabular}{lcccccccc}
+\toprule
+Model Configuration & Steps & CFG & FID $\downarrow$ & CLIP $\uparrow$ & LPIPS $\uparrow$ & Sharp $\uparrow$ & Latency (s/img) $\downarrow$ & Speedup \\
+\midrule
+Teacher\_DDIM\_50step & 50 & 7.5 & 140.90 & 30.96 & 0.6648 & 0.01647 & 8.345 & 1.0$\times$ \\
+Teacher\_DDIM\_8step & 8 & 7.5 & 145.39 & 31.04 & 0.6506 & 0.01766 & 1.530 & 5.5$\times$ \\
+Teacher\_DDIM\_4step & 4 & 7.5 & 189.77 & 29.10 & 0.6405 & 0.01726 & 0.879 & 9.5$\times$ \\
+Baseline\_Uniform\_LCD\_8step & 8 & 1.0 & 142.14 & 29.58 & 0.6584 & 0.01374 & 1.047 & 8.0$\times$ \\
+Ablation\_AdaptiveOnly\_LCD\_8step & 8 & 1.0 & 145.63 & 29.50 & 0.6490 & 0.01171 & 1.072 & 7.8$\times$ \\
+Ablation\_SpectralUniform\_LCD\_8step & 8 & 1.0 & 142.77 & 29.57 & 0.6468 & 0.01309 & 1.066 & 7.8$\times$ \\
+Proposed\_FreqAdaptive\_LCD\_8step & 8 & 1.0 & 145.96 & 29.35 & 0.6645 & 0.01556 & 1.044 & 8.0$\times$ \\
+Inverse\_Spectral\_LCD\_8step & 8 & 1.0 & 142.00 & 29.59 & 0.6530 & 0.01290 & 1.023 & 8.2$\times$ \\
+MetaMAML\_Spectral\_LCD\_8step & 8 & 1.0 & 142.64 & 29.90 & 0.6470 & 0.01467 & 1.020 & 8.2$\times$ \\
+Baseline\_Uniform\_LCD\_4step & 4 & 1.0 & 141.84 & 29.90 & 0.6376 & 0.01782 & 0.641 & 13.0$\times$ \\
+Ablation\_AdaptiveOnly\_LCD\_4step & 4 & 1.0 & 143.60 & 29.92 & 0.6337 & 0.01559 & 0.651 & 12.8$\times$ \\
+Ablation\_SpectralUniform\_LCD\_4step & 4 & 1.0 & 141.84 & 29.85 & 0.6396 & 0.01706 & 0.651 & 12.8$\times$ \\
+Proposed\_FreqAdaptive\_LCD\_4step & 4 & 1.0 & 146.16 & 29.83 & 0.6469 & 0.01994 & 0.640 & 13.0$\times$ \\
+Inverse\_Spectral\_LCD\_4step & 4 & 1.0 & 141.73 & 30.10 & 0.6422 & 0.01708 & 0.624 & 13.4$\times$ \\
+MetaMAML\_Spectral\_LCD\_4step & 4 & 1.0 & 143.09 & 30.03 & 0.6325 & 0.01885 & 0.624 & 13.4$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
