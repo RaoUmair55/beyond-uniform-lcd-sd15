@@ -69,13 +69,14 @@ Evaluated at $512 \times 512$ on a single Tesla T4 (`batch_size=4`, synchronized
     ├── fig5_master_15row_comparison.png
     └── fig6_four_paradigm_weights_and_maml.png
 ```
-##Reproducing on Kaggle
+## Reproducing on Kaggle
 Upload notebook.ipynb to Kaggle Notebooks with a Tesla T4 GPU and Internet ON.
 
 Attach MS COCO 2017 (awsaf49/coco-2017-dataset) and enable Persistence → Files only.
 
 Run Cells 1–30 sequentially (tested on PyTorch 2.11.0+cu130, Diffusers 0.42.0, Transformers 5.20.2, PEFT 0.21.2, and pip install --no-deps lpips).
-##Citation
+
+## Citation
 @misc{ahmed2026highnoise,
   title  = {High-Noise Gradient Conflict in Few-Step Latent Consistency Distillation: A Controlled Study of Timestep Weighting and Spectral Robustness},
   author = {Rao Umair Ahmed and Muhammad Fahad and Maaz Zulfiqar},
